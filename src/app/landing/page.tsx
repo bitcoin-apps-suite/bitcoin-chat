@@ -3,6 +3,7 @@
 import React from 'react';
 import ChatHeader from '@/components/ChatHeader';
 import Footer from '@/components/Footer';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '@/components/Amendments';
 
 export default function LandingPage() {
   return (
@@ -10,6 +11,7 @@ export default function LandingPage() {
       <ChatHeader />
       
       <main style={{ flex: 1, background: 'linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%)' }}>
+        <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
         {/* Hero Section */}
         <section style={{
           padding: '80px 20px 60px',
@@ -41,8 +43,8 @@ export default function LandingPage() {
               marginBottom: '40px',
               lineHeight: '1.6'
             }}>
-              Join exclusive chat rooms, pay per message, and earn dividends from the conversations you help create. 
-              Each chat room is a tokenized business where members become shareholders.
+              <del>Join exclusive chat rooms, pay per message, and earn dividends from the conversations you help create. 
+              Each chat room is a tokenized business where members become shareholders.</del> <AmendmentMark n={1} />
             </p>
             <div style={{ display: 'flex', gap: '20px', justifyContent: 'center', flexWrap: 'wrap' }}>
               <button style={{
@@ -131,7 +133,7 @@ export default function LandingPage() {
                 </div>
                 <h3 style={{ color: '#ff6500', fontSize: '22px', marginBottom: '15px' }}>Entry Fees</h3>
                 <p style={{ color: 'rgba(255, 255, 255, 0.8)', lineHeight: '1.6' }}>
-                  Premium chat rooms charge an entry fee in BSV. These fees are distributed to chat token holders as dividends.
+                  <del>Premium chat rooms charge an entry fee in BSV. These fees are distributed to chat token holders as dividends.</del> <AmendmentMark n={1} />
                 </p>
               </div>
               
@@ -157,7 +159,7 @@ export default function LandingPage() {
                 </div>
                 <h3 style={{ color: '#ff6500', fontSize: '22px', marginBottom: '15px' }}>Message Fees</h3>
                 <p style={{ color: 'rgba(255, 255, 255, 0.8)', lineHeight: '1.6' }}>
-                  Users pay a small fee per message. Quality conversations generate revenue that flows to chat shareholders.
+                  <del>Users pay a small fee per message. Quality conversations generate revenue that flows to chat shareholders.</del> <AmendmentMark n={1} />
                 </p>
               </div>
               
@@ -183,7 +185,7 @@ export default function LandingPage() {
                 </div>
                 <h3 style={{ color: '#ff6500', fontSize: '22px', marginBottom: '15px' }}>Token Trading</h3>
                 <p style={{ color: 'rgba(255, 255, 255, 0.8)', lineHeight: '1.6' }}>
-                  Chat tokens are tradeable on our exchange. Popular chat rooms appreciate in value as demand grows.
+                  <del>Chat tokens are tradeable on our exchange. Popular chat rooms appreciate in value as demand grows.</del> <AmendmentMark n={2} /> <AmendmentMark n={3} />
                 </p>
               </div>
             </div>
@@ -199,7 +201,7 @@ export default function LandingPage() {
               color: '#ffffff',
               marginBottom: '60px'
             }}>
-              Shareholder Chat Rooms
+              <del>Shareholder Chat Rooms</del> <AmendmentMark n={1} />
             </h2>
             <div style={{
               display: 'grid',
@@ -208,7 +210,7 @@ export default function LandingPage() {
             }}>
               {[
                 { icon: '🏢', title: 'Corporate Governance', desc: 'Chat rooms function like company board meetings with voting rights' },
-                { icon: '💰', title: 'Revenue Distribution', desc: 'Automatic dividend payments to token holders from chat revenue' },
+                { icon: '💰', title: <><del>Revenue Distribution</del> <AmendmentMark n={1} /></>, desc: <><del>Automatic dividend payments to token holders from chat revenue</del> <AmendmentMark n={1} /></> },
                 { icon: '🗳️', title: 'Democratic Decisions', desc: 'Token holders vote on chat rules, moderation, and fee structures' },
                 { icon: '📊', title: 'Transparent Analytics', desc: 'Real-time revenue, user metrics, and token performance tracking' }
               ].map((feature, index) => (
@@ -249,7 +251,7 @@ export default function LandingPage() {
               color: '#ffffff',
               marginBottom: '20px'
             }}>
-              Ready to Own a Piece of the Conversation?
+              <del>Ready to Own a Piece of the Conversation?</del> <AmendmentMark n={1} />
             </h2>
             <p style={{
               fontSize: '18px',
@@ -257,7 +259,7 @@ export default function LandingPage() {
               marginBottom: '40px',
               lineHeight: '1.6'
             }}>
-              Join exclusive chat rooms, become a shareholder, and earn from the conversations you help create.
+              <del>Join exclusive chat rooms, become a shareholder, and earn from the conversations you help create.</del> <AmendmentMark n={1} />
             </p>
             <div style={{ display: 'flex', gap: '20px', justifyContent: 'center', flexWrap: 'wrap' }}>
               <button style={{

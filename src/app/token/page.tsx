@@ -3,6 +3,7 @@
 import React from 'react';
 import ChatHeader from '@/components/ChatHeader';
 import Footer from '@/components/Footer';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '@/components/Amendments';
 
 export default function TokenPage() {
   return (
@@ -12,6 +13,7 @@ export default function TokenPage() {
       <main style={{ flex: 1, color: '#ffffff' }}>
         <div style={{ maxWidth: '1000px', margin: '0 auto', padding: '40px 20px' }}>
           
+          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer]} />
           {/* Hero Section */}
           <section style={{ textAlign: 'center', marginBottom: '80px' }}>
             <h1 style={{
@@ -69,8 +71,8 @@ export default function TokenPage() {
                 color: 'rgba(255, 255, 255, 0.9)',
                 marginBottom: '30px'
               }}>
-                Bitcoin Chat transforms conversations into <strong>tokenized businesses</strong>. Each chat room operates 
-                like a company where token holders are shareholders, earning dividends from entry fees and message charges.
+                <del>Bitcoin Chat transforms conversations into <strong>tokenized businesses</strong>. Each chat room operates 
+                like a company where token holders are shareholders, earning dividends from entry fees and message charges.</del> <AmendmentMark n={1} />
               </p>
               <p style={{
                 fontSize: '18px',
@@ -78,8 +80,8 @@ export default function TokenPage() {
                 color: 'rgba(255, 255, 255, 0.9)',
                 marginBottom: '30px'
               }}>
-                The $BCHAT token represents our revolutionary approach to creating sustainable chat communities that 
-                reward quality conversation and active participation through transparent revenue sharing.
+                <del>The $BCHAT token represents our revolutionary approach to creating sustainable chat communities that 
+                reward quality conversation and active participation through transparent revenue sharing.</del> <AmendmentMark n={1} />
               </p>
               
               <div style={{
@@ -90,8 +92,8 @@ export default function TokenPage() {
               }}>
                 {[
                   { title: 'Pay-Per-Message', desc: 'Users pay small fees for each message, creating immediate value from engagement' },
-                  { title: 'Entry Fees', desc: 'Premium chat rooms charge entry fees that are distributed to token holders' },
-                  { title: 'Shareholder Governance', desc: 'Token holders vote on chat rules, moderation policies, and fee structures' }
+                  { title: 'Entry Fees', desc: <><del>Premium chat rooms charge entry fees that are distributed to token holders</del> <AmendmentMark n={1} /></> },
+                  { title: <><del>Shareholder Governance</del> <AmendmentMark n={1} /></>, desc: 'Token holders vote on chat rules, moderation policies, and fee structures' }
                 ].map((point, index) => (
                   <div key={index} style={{
                     background: 'rgba(255, 101, 0, 0.05)',
@@ -130,11 +132,11 @@ export default function TokenPage() {
               <h3 style={{ color: '#ff6500', fontSize: '24px', marginBottom: '20px' }}>How It Works</h3>
               <ul style={{ listStyle: 'none', padding: 0 }}>
                 {[
-                  'Each chat room issues its own tokens representing ownership shares',
+                  <><del>Each chat room issues its own tokens representing ownership shares</del> <AmendmentMark n={1} /></>,
                   'Users pay entry fees and per-message charges in BSV cryptocurrency',
-                  'Revenue is automatically distributed to token holders as dividends',
+                  <><del>Revenue is automatically distributed to token holders as dividends</del> <AmendmentMark n={1} /></>,
                   'Token holders vote on chat governance, rules, and fee structures',
-                  'Popular chat rooms appreciate in value as demand for tokens grows'
+                  <><del>Popular chat rooms appreciate in value as demand for tokens grows</del> <AmendmentMark n={2} /></>
                 ].map((item, index) => (
                   <li key={index} style={{
                     display: 'flex',
@@ -168,7 +170,7 @@ export default function TokenPage() {
                   'Token allocation is discretionary - no guaranteed distribution for any chat activity',
                   'Participation does not create employment or contractual relationships',
                   'This is not a public investment offering or capital raising activity',
-                  'The Bitcoin Corporation LTD may offer regulated equity shares separately',
+                  <><del>The Bitcoin Corporation LTD may offer regulated equity shares separately</del> <AmendmentMark n={2} /></>,
                   'Regulatory frameworks may evolve - conduct your own legal due diligence'
                 ].map((notice, index) => (
                   <li key={index} style={{
@@ -221,14 +223,14 @@ export default function TokenPage() {
                   title: 'Premium Chat Rooms',
                   desc: 'Exclusive conversations with entry fees',
                   price: '$10-100',
-                  features: ['Entry fee required', 'Enhanced features', 'Quality discussions', 'Token holder profits'],
+                  features: ['Entry fee required', 'Enhanced features', 'Quality discussions', <><del>Token holder profits</del> <AmendmentMark n={1} /></>],
                   featured: true
                 },
                 {
                   title: 'Enterprise Rooms',
                   desc: 'Corporate boardrooms & shareholder meetings',
                   price: '$500+',
-                  features: ['High entry fees', 'Corporate governance', 'Voting mechanisms', 'Maximum dividends']
+                  features: ['High entry fees', 'Corporate governance', 'Voting mechanisms', <><del>Maximum dividends</del> <AmendmentMark n={1} /></>]
                 }
               ].map((tier, index) => (
                 <div key={index} style={{
@@ -305,9 +307,9 @@ export default function TokenPage() {
                 <span style={{ color: '#ff6500', fontSize: '20px' }}>→</span>
                 <span>Chat Room Revenue</span>
                 <span style={{ color: '#ff6500', fontSize: '20px' }}>→</span>
-                <span>Token Holder Dividends</span>
+                <del><span>Token Holder Dividends</span></del> <AmendmentMark n={1} />
                 <span style={{ color: '#ff6500', fontSize: '20px' }}>→</span>
-                <span>Shareholders Profit</span>
+                <del><span>Shareholders Profit</span></del> <AmendmentMark n={1} />
               </div>
             </div>
           </section>

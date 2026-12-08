@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import { Send, Paperclip, Phone, Video, Users, Settings } from 'lucide-react';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from './Amendments';
 
 interface Message {
   id: string;
@@ -214,8 +215,9 @@ const Chat: React.FC<ChatProps> = ({
           letterSpacing: '0.3px',
           fontWeight: '300'
         }}>
-          Paid, tokenised shareholder meetings. Trade access, value and community on Bitcoin
+          <del>Paid, tokenised shareholder meetings. Trade access, value and community on Bitcoin</del> <AmendmentMark n={1} />
         </p>
+        <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer]} />
       </div>
 
       <div className="chat-container">

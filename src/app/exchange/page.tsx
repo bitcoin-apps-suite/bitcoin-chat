@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import MinimalDock from '@/components/MinimalDock';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '@/components/Amendments';
 
 interface ChatToken {
   id: string;
@@ -105,6 +106,7 @@ export default function ExchangePage() {
           transition: 'margin 0.3s ease'
         }}>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 20px' }}>
+          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
           
           {/* Header */}
           <section style={{ marginBottom: '40px' }}>
@@ -125,7 +127,7 @@ export default function ExchangePage() {
               marginBottom: '30px',
               lineHeight: '1.6'
             }}>
-              Trade chat room tokens, invest in conversations, and earn dividends from community engagement.
+              <del>Trade chat room tokens, invest in conversations, and earn dividends from community engagement.</del> <AmendmentMark n={1} /> <AmendmentMark n={2} /> <AmendmentMark n={3} />
             </p>
             
             {/* Stats Bar */}
@@ -320,7 +322,7 @@ export default function ExchangePage() {
 
                   {/* Action Buttons */}
                   <div style={{ display: 'flex', gap: '6px' }}>
-                    <button style={{
+                    <button disabled title="Not offered (Amendment 3, 8 Dec 2026)" style={{
                       background: 'linear-gradient(135deg, #64c8ff 0%, #3b82f6 100%)',
                       border: 'none',
                       padding: '6px 12px',
@@ -328,10 +330,11 @@ export default function ExchangePage() {
                       color: '#ffffff',
                       fontSize: '12px',
                       fontWeight: '600',
-                      cursor: 'pointer',
+                      cursor: 'not-allowed',
+                      opacity: 0.5,
                       transition: 'all 0.2s ease'
                     }}>
-                      Buy
+                      Not offered
                     </button>
                     <button style={{
                       background: 'transparent',
@@ -383,12 +386,12 @@ export default function ExchangePage() {
                 {
                   step: '3',
                   title: 'Buy Tokens',
-                  desc: 'Purchase chat room tokens to become a shareholder in the conversation'
+                  desc: <><del>Purchase chat room tokens to become a shareholder in the conversation</del> <AmendmentMark n={1} /></>
                 },
                 {
                   step: '4',
-                  title: 'Earn Dividends',
-                  desc: 'Receive automatic payouts from entry fees and per-message charges'
+                  title: <><del>Earn Dividends</del> <AmendmentMark n={1} /></>,
+                  desc: <><del>Receive automatic payouts from entry fees and per-message charges</del> <AmendmentMark n={1} /></>
                 }
               ].map((item, index) => (
                 <div key={index} style={{

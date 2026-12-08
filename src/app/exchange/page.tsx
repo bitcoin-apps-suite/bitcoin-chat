@@ -385,7 +385,7 @@ export default function ExchangePage() {
                 },
                 {
                   step: '3',
-                  title: 'Buy Tokens',
+                  title: <><del>Buy Tokens</del> <AmendmentMark n={2} /></>,
                   desc: <><del>Purchase chat room tokens to become a shareholder in the conversation</del> <AmendmentMark n={1} /></>
                 },
                 {

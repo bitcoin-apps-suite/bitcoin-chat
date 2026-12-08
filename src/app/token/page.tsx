@@ -13,7 +13,7 @@ export default function TokenPage() {
       <main style={{ flex: 1, color: '#ffffff' }}>
         <div style={{ maxWidth: '1000px', margin: '0 auto', padding: '40px 20px' }}>
           
-          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer]} />
+          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, 'unused code containing old offer wording removed.']} />
           {/* Hero Section */}
           <section style={{ textAlign: 'center', marginBottom: '80px' }}>
             <h1 style={{
